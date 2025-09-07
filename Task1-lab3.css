@@ -1,0 +1,241 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #fff;
+  color: #333;
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 2em;
+  padding: 2em;
+}
+
+/* === Top header === */
+.main-container {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  align-items: center;
+  background: #f36c21;
+  color: white;
+  padding: 1.5em 2em;
+}
+
+.image img {
+  border-radius: 50%;
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+}
+
+.personal-info {
+  display: grid;
+  gap: 0.5em;
+  margin-left: 1.5em;
+}
+
+.personal-info h1 {
+  font-size: 1.8em;
+  font-weight: bold;
+}
+
+.personal-info h2 {
+  font-size: 1em;
+  text-transform: uppercase;
+  color: #ffe1c9;
+}
+
+.personal-info h3 {
+  font-size: 0.9em;
+  font-weight: normal;
+  color: #f0f0f0;
+}
+
+/* === Sidebar sections (Left column) === */
+.contact,
+.Languages,
+.skills,
+.online-info {
+  margin-bottom: 0.1em;
+}
+.text1 {
+  margin-left: 1em;
+  font-size: large;
+  font-weight: bold;
+}
+.contact p {
+  margin-bottom: 1em;
+}
+
+.Languages h2,
+.skills h2,
+.online-info h2,
+.contact h2,
+.online-info h3 {
+  font-size: 1.5em;
+  margin-bottom: 1em;
+  align-items: center;
+  justify-self: center;
+}
+
+/* Language bars */
+.Languages ul {
+  list-style: none;
+  display: grid;
+  gap: 3em;
+  padding: 0;
+}
+
+.Languages li {
+  display: grid;
+  grid-template-columns: 80px 1fr;
+  align-items: center;
+  font-size: 0.9em;
+}
+
+.lang-bar {
+  height: 8px;
+  background: #ddd;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.lang-bar span {
+  display: block;
+  height: 100%;
+  background: #f36c21;
+}
+
+.progress-list {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  padding: 0;
+  list-style: none;
+}
+
+.donut {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.donut::before {
+  content: "";
+  width: 60%;
+  height: 60%;
+  background: #fff;
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+}
+
+.donut span {
+  z-index: 2;
+}
+.donut.html {
+  background: conic-gradient(#ff0000 0deg 324deg, #eee 0deg);
+}
+.donut.css {
+  background: conic-gradient(#0011ff 0deg 288deg, #eee 0deg);
+}
+.donut.ai {
+  background: conic-gradient(#00ff08 0deg 352deg, #eee 0deg);
+}
+
+/* Online info buttons */
+.online-info {
+  display: grid;
+  gap: 1em;
+}
+
+.buttons {
+  display: inline-flex;
+}
+
+.linkedin-btn {
+  display: grid;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: #0077b5;
+  color: white;
+  text-decoration: none;
+  font-size: 24px;
+  margin-left: 5em;
+}
+.github-btn {
+  display: grid;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: black;
+  color: white;
+  text-decoration: none;
+  font-size: 24px;
+  margin-left: 2em;
+}
+
+/* === Main content sections (Right column) === */
+.Achievements,
+.education,
+.work-experience {
+  margin-bottom: 2em;
+  display: grid;
+  gap: 0.5em;
+}
+
+.Achievements h2,
+.education h2,
+.work-experience h2 {
+  background: #f36c21;
+  color: white;
+  font-size: 1.1em;
+  padding: 1.5em;
+  border: none 1px solid;
+  border-radius: 5px;
+}
+
+.Achievements ul,
+.education ul,
+.work-experience ul {
+  list-style: none;
+  padding-left: 1em;
+  display: grid;
+  gap: 0.5em;
+}
+
+.head {
+  font-weight: bold;
+  font-size: 1em;
+}
+.bar-container {
+  background-color: rgb(196, 196, 196);
+  border-radius: 5px;
+  overflow: hidden;
+  margin-top: 0.5em;
+}
+.bar {
+  height: 2em;
+  background-color: yellow;
+}
+
+.bar2 {
+  height: 2em;
+  background-color: red;
+}
